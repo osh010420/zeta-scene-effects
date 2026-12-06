@@ -1,12 +1,19 @@
 {
   "manifest_version": 3,
   "name": "Zeta Scene FX",
-  "version": "0.0.2",
-  "description": "제타 채팅의 장면 묘사에 맞춰 화면 연출 효과를 보여 줍니다. (v0.1: 메시지 구조 확인용)",
+  "version": "0.0.5",
+  "description": "제타 채팅의 장면 묘사에 맞춰 화면 연출 효과를 보여 줍니다. (v0.4: 장면 판정 연결)",
   "content_scripts": [
     {
-      "matches": ["https://zeta-ai.io/*", "https://frame.pingpong.ai/*"],
-      "js": ["content.js"],
+      "matches": [
+        "https://zeta-ai.io/*",
+        "https://frame.pingpong.ai/*"
+      ],
+      "js": [
+        "rules.js",
+        "effects.js",
+        "content.js"
+      ],
       "all_frames": true,
       "run_at": "document_idle"
     }
