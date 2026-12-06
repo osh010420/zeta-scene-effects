@@ -1,8 +1,20 @@
 {
   "manifest_version": 3,
   "name": "Zeta Scene FX",
-  "version": "0.0.5",
-  "description": "제타 채팅의 장면 묘사에 맞춰 화면 연출 효과를 보여 줍니다. (v0.4: 장면 판정 연결)",
+  "version": "0.5.0",
+  "description": "제타 채팅의 장면 묘사에 맞춰 시간대와 비·눈 효과를 화면에 은은하게 보여 줍니다.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Zeta Scene FX"
+  },
   "content_scripts": [
     {
       "matches": [

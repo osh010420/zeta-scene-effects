@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>Zeta Scene FX</title>
+<style>
+  body { width: 240px; margin: 0; padding: 14px 16px; font: 13px/1.5 system-ui, sans-serif; color: #e4e4e7; background: #18181b; }
+  h1 { margin: 0 0 2px; font-size: 15px; }
+  p { margin: 0 0 12px; color: #a1a1aa; font-size: 12px; }
+  .row { display: flex; align-items: center; justify-content: space-between; margin: 10px 0; }
+  .scene { padding: 8px 10px; border-radius: 8px; background: #27272a; }
+  .scene b { color: #fff; }
+  .strength { display: flex; gap: 4px; }
+  .strength label { flex: 1; text-align: center; padding: 4px 0; border-radius: 6px; background: #27272a; cursor: pointer; }
+  .strength input { display: none; }
+  .strength input:checked + span { color: #fff; font-weight: 600; }
+  .strength label:has(input:checked) { background: #6d4fd8; }
+  .dev { margin-top: 14px; padding-top: 10px; border-top: 1px solid #3f3f46; color: #a1a1aa; font-size: 12px; }
+</style>
+</head>
+<body>
+  <h1>Zeta Scene FX</h1>
+  <p>장면 묘사에 맞춰 화면 가장자리에<br>시간대와 비·눈 효과를 보여 줘요.</p>
+
+  <div class="scene">지금 장면: <b id="scene">-</b></div>
+
+  <label class="row">효과 켜기 <input type="checkbox" id="enabled"></label>
+
+  <div>세기</div>
+  <div class="strength">
+    <label><input type="radio" name="strength" value="weak"><span>약하게</span></label>
+    <label><input type="radio" name="strength" value="normal"><span>보통</span></label>
+    <label><input type="radio" name="strength" value="strong"><span>강하게</span></label>
+  </div>
+
+  <label class="row dev">판정 과정 보기 (개발용) <input type="checkbox" id="debug"></label>
+
+  <script src="popup.js"></script>
+</body>
+</html>
